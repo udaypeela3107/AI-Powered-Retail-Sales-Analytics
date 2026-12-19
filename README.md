@@ -111,6 +111,7 @@ represent illustrative business scenarios.
 - Data-supported business recommendations
 
 ## Power BI Dashboard
+![Power BI Dashboard](Power%20BI%20dashboard.png)
 
 The interactive dashboard includes:
 
@@ -128,6 +129,7 @@ Dashboard screenshots are available in the
 [Screenshots](Screenshots/) folder.
 
 ## Data Validation and Testing
+![Excel Validation](Excel%20validation.png)
 
 Excel was used as an independent reference for validating
 the AI-generated results.
@@ -164,16 +166,19 @@ Actual business improvements have not been measured.
 
 ## Repository Structure
 
+## Repository Structure
+
 ```text
 AI-Powered-Retail-Sales-Analytics/
-├── Data/
-├── Excel_Validation/
-├── Power_BI/
 ├── AI_Configuration/
 │   ├── Project_Instructions.md
 │   └── Analysis_Prompts.md
-├── Screenshots/
-├── Documentation/
+├── Retail_Sales_2025.csv
+├── Retail_Sales_Dashboard.pbix
+├── Retail_Sales_Validation.xlsx
+├── Power BI dashboard.png
+├── Excel validation.png
+├── Uday_Kumar_Peela_Keter_AI_Case_Study.pdf
 └── README.md
 ```
 
